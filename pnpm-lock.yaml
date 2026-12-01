@@ -18,20 +18,20 @@ importers:
         specifier: 15.0.0
         version: 15.0.0(vue@3.5.46(typescript@6.0.3))
       chart.js:
-        specifier: 4.6.1
-        version: 4.6.1
+        specifier: 4.6.2
+        version: 4.6.2
       chartjs-adapter-dayjs-4:
         specifier: 1.0.4
-        version: 1.0.4(chart.js@4.6.1)(dayjs@1.11.23)
+        version: 1.0.4(chart.js@4.6.2)(dayjs@1.11.23)
       chartjs-plugin-annotation:
         specifier: 3.1.0
-        version: 3.1.0(chart.js@4.6.1)
+        version: 3.1.0(chart.js@4.6.2)
       dayjs:
         specifier: 1.11.23
         version: 1.11.23
       openvue:
         specifier: 1.0.0
-        version: 1.0.0(chart.js@4.6.1)(vue@3.5.46(typescript@6.0.3))
+        version: 1.0.0(chart.js@4.6.2)(vue@3.5.46(typescript@6.0.3))
       papaparse:
         specifier: 5.7.1
         version: 5.7.1
@@ -939,8 +939,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@kurkle/color@0.3.4':
-    resolution: {integrity: sha512-M5UknZPHRu3DEDWoipU6sE8PdkZ6Z/S+v4dD+Ke8IaNlpdSQah50lz1KtcFBa2vsdOnwbbnxJwVM4wty6udA5w==}
+  '@kurkle/color@0.6.6':
+    resolution: {integrity: sha512-Bd1NjGyoe27ExXRIBu13YymFP6k/wFxpUkX97Z3RlofLFV43nECB2G8vETZzcZzz2Ct2oRzwYElX65lxyi5UNg==}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -2147,9 +2147,9 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
-  chart.js@4.6.1:
-    resolution: {integrity: sha512-hJyniucsFmq//EvXYvJ6c6mahPoI3kaxdjVH8awTaJ/fDNWeSqqqArixMJWkWNN6fcYvPU3HneSANFNYtRi61g==}
-    engines: {pnpm: '>=8'}
+  chart.js@4.6.2:
+    resolution: {integrity: sha512-xachB+pPHjp0syJi7llUBA1w3kMYl6NF3o7eVrvjnWCT+IB2zMaF2pX5UYDiwbbfsioFEIRnAjreNOMsGj5TIA==}
+    engines: {pnpm: '>=12'}
 
   chartjs-adapter-dayjs-4@1.0.4:
     resolution: {integrity: sha512-yy9BAYW4aNzPVrCWZetbILegTRb7HokhgospPoC3b5iZ5qdlqNmXts2KdSp6AqnjkPAp/YWyHDxLvIvwt5x81w==}
@@ -5104,7 +5104,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@kurkle/color@0.3.4': {}
+  '@kurkle/color@0.6.6': {}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -6147,18 +6147,18 @@ snapshots:
 
   chai@6.3.0: {}
 
-  chart.js@4.6.1:
+  chart.js@4.6.2:
     dependencies:
-      '@kurkle/color': 0.3.4
+      '@kurkle/color': 0.6.6
 
-  chartjs-adapter-dayjs-4@1.0.4(chart.js@4.6.1)(dayjs@1.11.23):
+  chartjs-adapter-dayjs-4@1.0.4(chart.js@4.6.2)(dayjs@1.11.23):
     dependencies:
-      chart.js: 4.6.1
+      chart.js: 4.6.2
       dayjs: 1.11.23
 
-  chartjs-plugin-annotation@3.1.0(chart.js@4.6.1):
+  chartjs-plugin-annotation@3.1.0(chart.js@4.6.2):
     dependencies:
-      chart.js: 4.6.1
+      chart.js: 4.6.2
 
   chokidar@5.0.0:
     dependencies:
@@ -7149,7 +7149,7 @@ snapshots:
       powershell-utils: 0.2.1
       wsl-utils: 1.0.0
 
-  openvue@1.0.0(chart.js@4.6.1)(vue@3.5.46(typescript@6.0.3)):
+  openvue@1.0.0(chart.js@4.6.2)(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@openuxkit/styled': 1.0.0
       '@openuxkit/styles': 1.1.0
@@ -7157,7 +7157,7 @@ snapshots:
       '@openvue/core': 1.0.0(vue@3.5.46(typescript@6.0.3))
       '@openvue/icons': 1.0.0(vue@3.5.46(typescript@6.0.3))
     optionalDependencies:
-      chart.js: 4.6.1
+      chart.js: 4.6.2
     transitivePeerDependencies:
       - vue
 
