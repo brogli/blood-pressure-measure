@@ -18,7 +18,7 @@
     "format": "oxfmt src/"
   },
   "dependencies": {
-    "@openuxkit/themes": "1.1.0",
+    "@openuxkit/themes": "1.4.1",
     "@openvue/openicons": "1.0.0",
     "@vueuse/core": "15.0.0",
     "chart.js": "4.6.2",
