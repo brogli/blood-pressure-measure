@@ -97,8 +97,8 @@ importers:
         specifier: 1.89.0
         version: 1.89.0(oxlint@1.89.0)
       eslint-plugin-playwright:
-        specifier: 2.12.2
-        version: 2.12.2(eslint@10.17.0(jiti@2.7.0))
+        specifier: 2.12.3
+        version: 2.12.3(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-vue:
         specifier: 10.13.0
         version: 10.13.0(@typescript-eslint/parser@8.71.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0)))
@@ -2380,8 +2380,8 @@ packages:
     peerDependencies:
       oxlint: ~1.89.0
 
-  eslint-plugin-playwright@2.12.2:
-    resolution: {integrity: sha512-sYRCyAEACD3URVoFTfldZcvZNdlJ1r5414gilOTsDCu26PY7l4dUl/3o9ohIEltZgaDS1VXD1mG5xU1KlIGJSw==}
+  eslint-plugin-playwright@2.12.3:
+    resolution: {integrity: sha512-aMDg5uFL7NMf1Ej4xVI9NdJGcS1dbOpPJ/OgkjAnuJI0IgW0hYjV7o2S/mC1Ob5hBw5Bz7qOz5FoUiz6OF//nA==}
     engines: {node: '>=16.9.0'}
     peerDependencies:
       eslint: '>=8.40.0'
@@ -6400,7 +6400,7 @@ snapshots:
       jsonc-parser: 3.3.1
       oxlint: 1.89.0
 
-  eslint-plugin-playwright@2.12.2(eslint@10.17.0(jiti@2.7.0)):
+  eslint-plugin-playwright@2.12.3(eslint@10.17.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)
       globals: 17.14.0
