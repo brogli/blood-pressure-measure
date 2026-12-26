@@ -33,8 +33,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0(chart.js@4.6.3)(vue@3.5.47(typescript@6.0.3))
       papaparse:
-        specifier: 5.7.1
-        version: 5.7.1
+        specifier: 5.7.2
+        version: 5.7.2
       pinia:
         specifier: 4.0.3
         version: 4.0.3(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
@@ -70,8 +70,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       '@types/papaparse':
-        specifier: 5.5.2
-        version: 5.5.2
+        specifier: 5.5.3
+        version: 5.5.3
       '@vitejs/plugin-vue':
         specifier: 6.1.1
         version: 6.1.1(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3))
@@ -1667,8 +1667,8 @@ packages:
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
-  '@types/papaparse@5.5.2':
-    resolution: {integrity: sha512-gFnFp/JMzLHCwRf7tQHrNnfhN4eYBVYYI897CGX4MY1tzY9l2aLkVyx2IlKZ/SAqDbB3I1AOZW5gTMGGsqWliA==}
+  '@types/papaparse@5.5.3':
+    resolution: {integrity: sha512-sIPjMQNgLRk4ZaZHRDv89N9h3017DEVqSLqwjbkvh5Jdv+hgotdaT2U/wRSDbNCqWKOFm8pPWYPBJe3UaxV2mQ==}
 
   '@types/resolve@1.20.2':
     resolution: {integrity: sha512-60BCwRFOZCQhDncwQdxxeOEEkbc5dIMccYLwbxsS4TUNeVECQ/pBJ0j09mrHOl/JJvpRPGwO9SvE4nR2Nb/a4Q==}
@@ -3187,8 +3187,8 @@ packages:
   package-json-from-dist@1.0.1:
     resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
 
-  papaparse@5.7.1:
-    resolution: {integrity: sha512-qOR+UDWv6D3hMxnWWOk0ZpBdCkd+kw5Yh7aXOaNSQU8A+73EA2bhW7EiUix/hY0yulUi5FRvt7PpYSI2VDvY0g==}
+  papaparse@5.7.2:
+    resolution: {integrity: sha512-yRPSoKeuvndaxIyK7YYBQ0ZA9OvF7DkDIH4PYB5Ro7lUi3nB8hQhqELHlJ1DwyrTa25jORyhyiG0OsN1RbBdhA==}
 
   parse5@8.0.1:
     resolution: {integrity: sha512-z1e/HMG90obSGeidlli3hj7cbocou0/wa5HacvI3ASx34PecNjNQeaHNo5WIZpWofN9kgkqV1q5YvXe3F0FoPw==}
@@ -5549,7 +5549,7 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/papaparse@5.5.2':
+  '@types/papaparse@5.5.3':
     dependencies:
       '@types/node': 26.6.12
 
@@ -7213,7 +7213,7 @@ snapshots:
 
   package-json-from-dist@1.0.1: {}
 
-  papaparse@5.7.1: {}
+  papaparse@5.7.2: {}
 
   parse5@8.0.1:
     dependencies:
