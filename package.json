@@ -42,7 +42,7 @@
     "@types/node": "26.6.12",
     "@types/papaparse": "5.5.3",
     "@vitejs/plugin-vue": "6.1.2",
-    "@vitest/eslint-plugin": "1.6.28",
+    "@vitest/eslint-plugin": "1.6.29",
     "@vue/eslint-config-typescript": "14.9.0",
     "@vue/test-utils": "2.6.0",
     "@vue/tsconfig": "0.9.1",
